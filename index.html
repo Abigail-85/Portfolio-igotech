@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio IgoTech</title>
+
+<style>
+{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    line-height:1.6;
+    background:#f5f5f5;
+}
+
+header{
+    background:#1e3a8a;
+    color:white;
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.hero{
+    background:white;
+    text-align:center;
+    padding:100px 20px;
+}
+
+.hero h1{
+    font-size:45px;
+    color:#1e3a8a;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:20px;
+}
+
+.hero button{
+    margin-top:25px;
+    padding:12px 25px;
+    background:#1e3a8a;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+section{
+    padding:60px 20px;
+}
+
+section h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#1e3a8a;
+}
+
+.services-container{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.service{
+    background:white;
+    width:250px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.projects{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.project{
+    background:white;
+    width:300px;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.project img{
+    width:100%;
+    display:block;
+}
+
+.project h3{
+    padding:15px;
+}
+
+.testimonial{
+    max-width:700px;
+    margin:20px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.testimonial h4{
+    margin-top:10px;
+    color:#1e3a8a;
+}
+
+form{
+    max-width:700px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+}
+
+form input,
+form textarea{
+    margin-bottom:15px;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+form button{
+    background:#1e3a8a;
+    color:white;
+    padding:12px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+footer{
+    background:#1e3a8a;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+
+    header{
+        flex-direction:column;
+    }
+
+    nav ul{
+        flex-direction:column;
+        margin-top:15px;
+    }
+
+    nav ul li{
+        margin:10px 0;
+    }
+
+    .hero h1{
+        font-size:32px;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <div class="logo">IgoTech</div>
+
+    <nav>
+        <ul>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#realisations">Réalisations</a></li>
+            <li><a href="#temoignages">Témoignages</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="accueil" class="hero">
+    <h1>Bienvenue chez IgoTech</h1>
+    <p>Votre partenaire digital de confiance</p>
+    <button>Découvrir nos services</button>
+</section>
+
+<section id="services">
+    <h2>Nos Services</h2>
+
+    <div class="services-container">
+
+        <div class="service">
+            <h3>Création de Sites Web</h3>
+            <p>Développement de sites modernes et responsives.</p>
+        </div>
+
+        <div class="service">
+            <h3>Gestion des Réseaux Sociaux</h3>
+            <p>Animation et gestion des communautés.</p>
+        </div>
+
+        <div class="service">
+            <h3>Création de Contenu Visuel</h3>
+            <p>Création d'affiches, logos et supports numériques.</p>
+        </div>
+
+        <div class="service">
+            <h3>Marketing Digital</h3>
+            <p>Campagnes publicitaires et référencement web.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="realisations">
+    <h2>Nos Réalisations</h2>
+
+    <div class="projects">
+
+        <div class="project">
+            <img src="https://via.placeholder.com/300x200" alt="Projet 1">
+            <h3>Projet Site E-commerce</h3>
+        </div>
+
+        <div class="project">
+            <img src="https://via.placeholder.com/300x200" alt="Projet 2">
+            <h3>Projet Gestion Réseaux Sociaux</h3>
+        </div>
+
+        <div class="project">
+            <img src="https://via.placeholder.com/300x200" alt="Projet 3">
+            <h3>Projet Marketing Digital</h3>
+        </div>
+
+    </div>
+</section>
+
+<section id="temoignages">
+    <h2>Témoignages Clients</h2>
+
+    <div class="testimonial">
+        <p>
+            "IgoTech a réalisé notre site web avec professionnalisme.
+            Nous sommes très satisfaits du résultat."
+        </p>
+        <h4>Client A</h4>
+    </div>
+
+    <div class="testimonial">
+        <p>
+            "Une équipe dynamique et réactive.
+            Nos réseaux sociaux ont gagné en visibilité."
+        </p>
+        <h4>Client B</h4>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contactez-nous</h2>
+
+    <form>
+        <input type="text" placeholder="Votre nom" required>
+
+        <input type="email" placeholder="Votre email" required>
+
+        <textarea rows="5" placeholder="Votre message" required></textarea>
+
+        <button type="submit">Envoyer</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 IgoTech - Tous droits réservés</p>
+</footer>
+
+</body>
+</html>
